@@ -14,6 +14,7 @@ https://leetcode.com/u/sudeepchandra/
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sudeepchandra2007/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/sudeepchandra2007/LeetCode/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/sudeepchandra2007/LeetCode/tree/master/0035-search-insert-position) |
+| [0066-plus-one](https://github.com/sudeepchandra2007/LeetCode/tree/master/0066-plus-one) |
 | [0136-single-number](https://github.com/sudeepchandra2007/LeetCode/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/sudeepchandra2007/LeetCode/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/sudeepchandra2007/LeetCode/tree/master/0349-intersection-of-two-arrays) |
@@ -28,6 +29,7 @@ https://leetcode.com/u/sudeepchandra/
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/sudeepchandra2007/LeetCode/tree/master/0009-palindrome-number) |
+| [0066-plus-one](https://github.com/sudeepchandra2007/LeetCode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/sudeepchandra2007/LeetCode/tree/master/0069-sqrtx) |
 | [0258-add-digits](https://github.com/sudeepchandra2007/LeetCode/tree/master/0258-add-digits) |
 | [0326-power-of-three](https://github.com/sudeepchandra2007/LeetCode/tree/master/0326-power-of-three) |
