@@ -12,6 +12,7 @@ https://leetcode.com/u/sudeepchandra/
 | [0001-two-sum](https://github.com/sudeepchandra2007/LeetCode/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sudeepchandra2007/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/sudeepchandra2007/LeetCode/tree/master/0027-remove-element) |
+| [0035-search-insert-position](https://github.com/sudeepchandra2007/LeetCode/tree/master/0035-search-insert-position) |
 | [0136-single-number](https://github.com/sudeepchandra2007/LeetCode/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/sudeepchandra2007/LeetCode/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/sudeepchandra2007/LeetCode/tree/master/0349-intersection-of-two-arrays) |
@@ -43,6 +44,7 @@ https://leetcode.com/u/sudeepchandra/
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/sudeepchandra2007/LeetCode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/sudeepchandra2007/LeetCode/tree/master/0069-sqrtx) |
 | [0349-intersection-of-two-arrays](https://github.com/sudeepchandra2007/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 ## String
