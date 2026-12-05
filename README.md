@@ -56,6 +56,7 @@ https://leetcode.com/u/sudeepchandra/
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/sudeepchandra2007/LeetCode/tree/master/0014-longest-common-prefix) |
+| [0020-valid-parentheses](https://github.com/sudeepchandra2007/LeetCode/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sudeepchandra2007/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/sudeepchandra2007/LeetCode/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/sudeepchandra2007/LeetCode/tree/master/0125-valid-palindrome) |
@@ -124,5 +125,10 @@ https://leetcode.com/u/sudeepchandra/
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/sudeepchandra2007/LeetCode/tree/master/0020-valid-parentheses) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/sudeepchandra2007/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/sudeepchandra2007/LeetCode/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
