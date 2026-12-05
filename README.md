@@ -62,6 +62,7 @@ https://leetcode.com/u/sudeepchandra/
 | [0344-reverse-string](https://github.com/sudeepchandra2007/LeetCode/tree/master/0344-reverse-string) |
 | [0389-find-the-difference](https://github.com/sudeepchandra2007/LeetCode/tree/master/0389-find-the-difference) |
 | [0415-add-strings](https://github.com/sudeepchandra2007/LeetCode/tree/master/0415-add-strings) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/sudeepchandra2007/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3798-largest-even-number](https://github.com/sudeepchandra2007/LeetCode/tree/master/3798-largest-even-number) |
 | [3884-first-matching-character-from-both-ends](https://github.com/sudeepchandra2007/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Recursion
@@ -81,6 +82,7 @@ https://leetcode.com/u/sudeepchandra/
 | ------- |
 | [0258-add-digits](https://github.com/sudeepchandra2007/LeetCode/tree/master/0258-add-digits) |
 | [0415-add-strings](https://github.com/sudeepchandra2007/LeetCode/tree/master/0415-add-strings) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/sudeepchandra2007/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -119,4 +121,8 @@ https://leetcode.com/u/sudeepchandra/
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sudeepchandra2007/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Stack
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/sudeepchandra2007/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
