@@ -18,6 +18,7 @@ https://leetcode.com/u/sudeepchandra/
 | [0136-single-number](https://github.com/sudeepchandra2007/LeetCode/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/sudeepchandra2007/LeetCode/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/sudeepchandra2007/LeetCode/tree/master/0349-intersection-of-two-arrays) |
+| [2295-replace-elements-in-an-array](https://github.com/sudeepchandra2007/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -25,6 +26,7 @@ https://leetcode.com/u/sudeepchandra/
 | [0217-contains-duplicate](https://github.com/sudeepchandra2007/LeetCode/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/sudeepchandra2007/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/sudeepchandra2007/LeetCode/tree/master/0389-find-the-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/sudeepchandra2007/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 ## Math
 |  |
 | ------- |
@@ -83,6 +85,7 @@ https://leetcode.com/u/sudeepchandra/
 | ------- |
 | [0258-add-digits](https://github.com/sudeepchandra2007/LeetCode/tree/master/0258-add-digits) |
 | [0415-add-strings](https://github.com/sudeepchandra2007/LeetCode/tree/master/0415-add-strings) |
+| [2295-replace-elements-in-an-array](https://github.com/sudeepchandra2007/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/sudeepchandra2007/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Dynamic Programming
 |  |
