@@ -23,6 +23,7 @@ https://leetcode.com/u/sudeepchandra/
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/sudeepchandra2007/LeetCode/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/sudeepchandra2007/LeetCode/tree/master/0013-roman-to-integer) |
 | [0217-contains-duplicate](https://github.com/sudeepchandra2007/LeetCode/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/sudeepchandra2007/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/sudeepchandra2007/LeetCode/tree/master/0389-find-the-difference) |
@@ -31,6 +32,7 @@ https://leetcode.com/u/sudeepchandra/
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/sudeepchandra2007/LeetCode/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/sudeepchandra2007/LeetCode/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/sudeepchandra2007/LeetCode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/sudeepchandra2007/LeetCode/tree/master/0069-sqrtx) |
 | [0258-add-digits](https://github.com/sudeepchandra2007/LeetCode/tree/master/0258-add-digits) |
@@ -57,6 +59,7 @@ https://leetcode.com/u/sudeepchandra/
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/sudeepchandra2007/LeetCode/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/sudeepchandra2007/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/sudeepchandra2007/LeetCode/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sudeepchandra2007/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
