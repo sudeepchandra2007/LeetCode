@@ -74,6 +74,7 @@ https://leetcode.com/u/sudeepchandra/
 ## Recursion
 |  |
 | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/sudeepchandra2007/LeetCode/tree/master/0021-merge-two-sorted-lists) |
 | [0326-power-of-three](https://github.com/sudeepchandra2007/LeetCode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/sudeepchandra2007/LeetCode/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/sudeepchandra2007/LeetCode/tree/master/0509-fibonacci-number) |
@@ -137,4 +138,8 @@ https://leetcode.com/u/sudeepchandra/
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/sudeepchandra2007/LeetCode/tree/master/0020-valid-parentheses) |
+## Linked List
+|  |
+| ------- |
+| [0021-merge-two-sorted-lists](https://github.com/sudeepchandra2007/LeetCode/tree/master/0021-merge-two-sorted-lists) |
 <!---LeetCode Topics End-->
