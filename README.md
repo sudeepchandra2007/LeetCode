@@ -18,6 +18,7 @@ https://leetcode.com/u/sudeepchandra/
 | [0136-single-number](https://github.com/sudeepchandra2007/LeetCode/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/sudeepchandra2007/LeetCode/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/sudeepchandra2007/LeetCode/tree/master/0349-intersection-of-two-arrays) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sudeepchandra2007/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/sudeepchandra2007/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 ## Hash Table
 |  |
@@ -27,6 +28,7 @@ https://leetcode.com/u/sudeepchandra/
 | [0217-contains-duplicate](https://github.com/sudeepchandra2007/LeetCode/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/sudeepchandra2007/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/sudeepchandra2007/LeetCode/tree/master/0389-find-the-difference) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sudeepchandra2007/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/sudeepchandra2007/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 ## Math
 |  |
@@ -68,6 +70,7 @@ https://leetcode.com/u/sudeepchandra/
 | [0344-reverse-string](https://github.com/sudeepchandra2007/LeetCode/tree/master/0344-reverse-string) |
 | [0389-find-the-difference](https://github.com/sudeepchandra2007/LeetCode/tree/master/0389-find-the-difference) |
 | [0415-add-strings](https://github.com/sudeepchandra2007/LeetCode/tree/master/0415-add-strings) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sudeepchandra2007/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/sudeepchandra2007/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3798-largest-even-number](https://github.com/sudeepchandra2007/LeetCode/tree/master/3798-largest-even-number) |
 | [3884-first-matching-character-from-both-ends](https://github.com/sudeepchandra2007/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
@@ -142,4 +145,8 @@ https://leetcode.com/u/sudeepchandra/
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/sudeepchandra2007/LeetCode/tree/master/0021-merge-two-sorted-lists) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sudeepchandra2007/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
