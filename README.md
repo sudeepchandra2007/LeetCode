@@ -37,6 +37,7 @@ https://leetcode.com/u/sudeepchandra/
 | [0013-roman-to-integer](https://github.com/sudeepchandra2007/LeetCode/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/sudeepchandra2007/LeetCode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/sudeepchandra2007/LeetCode/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/sudeepchandra2007/LeetCode/tree/master/0070-climbing-stairs) |
 | [0258-add-digits](https://github.com/sudeepchandra2007/LeetCode/tree/master/0258-add-digits) |
 | [0326-power-of-three](https://github.com/sudeepchandra2007/LeetCode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/sudeepchandra2007/LeetCode/tree/master/0342-power-of-four) |
@@ -98,10 +99,12 @@ https://leetcode.com/u/sudeepchandra/
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/sudeepchandra2007/LeetCode/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/sudeepchandra2007/LeetCode/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/sudeepchandra2007/LeetCode/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/sudeepchandra2007/LeetCode/tree/master/0509-fibonacci-number) |
 ## Number Theory
 |  |
