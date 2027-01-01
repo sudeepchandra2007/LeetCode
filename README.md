@@ -16,6 +16,7 @@ https://leetcode.com/u/sudeepchandra/
 | [0035-search-insert-position](https://github.com/sudeepchandra2007/LeetCode/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/sudeepchandra2007/LeetCode/tree/master/0066-plus-one) |
 | [0136-single-number](https://github.com/sudeepchandra2007/LeetCode/tree/master/0136-single-number) |
+| [0169-majority-element](https://github.com/sudeepchandra2007/LeetCode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/sudeepchandra2007/LeetCode/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/sudeepchandra2007/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/sudeepchandra2007/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -25,6 +26,7 @@ https://leetcode.com/u/sudeepchandra/
 | ------- |
 | [0001-two-sum](https://github.com/sudeepchandra2007/LeetCode/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/sudeepchandra2007/LeetCode/tree/master/0013-roman-to-integer) |
+| [0169-majority-element](https://github.com/sudeepchandra2007/LeetCode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/sudeepchandra2007/LeetCode/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/sudeepchandra2007/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/sudeepchandra2007/LeetCode/tree/master/0389-find-the-difference) |
@@ -113,6 +115,7 @@ https://leetcode.com/u/sudeepchandra/
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/sudeepchandra2007/LeetCode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/sudeepchandra2007/LeetCode/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/sudeepchandra2007/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/sudeepchandra2007/LeetCode/tree/master/0389-find-the-difference) |
@@ -153,9 +156,18 @@ https://leetcode.com/u/sudeepchandra/
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/sudeepchandra2007/LeetCode/tree/master/0169-majority-element) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/sudeepchandra2007/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Interactive
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/sudeepchandra2007/LeetCode/tree/master/0278-first-bad-version) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/sudeepchandra2007/LeetCode/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/sudeepchandra2007/LeetCode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
